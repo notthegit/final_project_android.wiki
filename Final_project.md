@@ -10,17 +10,22 @@ Your can learn what to do to win by read conversation between you and troop and 
 3. มีเสียงประกอบ
 
 หน้าจอในแต่ละหน้าของ Commander
-
+![MainActivity](https://github.com/notthegit/final_project_android/blob/master/Screenshot/MainActivity.png)
 MainActivity
 
+![HelpActivity](https://github.com/notthegit/final_project_android/blob/master/Screenshot/HelpActivity.png)
 HelpActivity
 
+![Stage1](https://github.com/notthegit/final_project_android/blob/master/Screenshot/Stage1.png)
 Stage1
 
+![Stage2](https://github.com/notthegit/final_project_android/blob/master/Screenshot/Stage2.png)
 Stage2
 
+![Stage3](https://github.com/notthegit/final_project_android/blob/master/Screenshot/Stage3.png)
 Stage3
 
+![Stage4](https://github.com/notthegit/final_project_android/blob/master/Screenshot/Stage4.png)
 Stage4
 
 API ที่ใช้
