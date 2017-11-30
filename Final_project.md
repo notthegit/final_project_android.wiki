@@ -1,0 +1,11 @@
+Introduction to Commander
+
+Commander is a game where you complete you mission by click on a object in a map.
+
+Your can learn what to do to win by read conversation between you and troop and HQ
+
+เกมส์ Commander มีความสามารถดังนี้
+1. สามารถกดบนแผนที่เพื่อโจมตีเป้าหมายต่างๆ
+2. สามารถเชื่อต่อกับบัญชีของ Facebook ได้
+API ที่ใช้
+* Facebook
