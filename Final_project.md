@@ -35,6 +35,10 @@ APK
 
 [Commander](https://github.com/notthegit/final_project_android/blob/master/Commander/app/release/app-release.apk)
 
-Monkey testing VDO
+VDO Presentation
+
+[Commander Presentation](https://youtu.be/VSgxMsbMRF4)
+
+VDO Monkey testing
 
 [monkey testing](https://youtu.be/n8AbwEV5KnQ)
