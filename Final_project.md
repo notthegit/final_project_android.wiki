@@ -33,7 +33,7 @@ API ที่ใช้
 
 APK
 
-[Commander](https://github.com/notthegit/final_project_android/tree/master/Commander/app/release)
+[Commander](https://github.com/notthegit/final_project_android/blob/master/Commander/app/release/app-release.apk)
 
 Monkey testing VDO
 
