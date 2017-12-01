@@ -39,6 +39,10 @@ VDO Presentation
 
 [Commander Presentation](https://youtu.be/VSgxMsbMRF4)
 
+VDO Review
+
+[Review Commander](https://youtu.be/thKrdv5XLgc)
+
 VDO Monkey testing
 
 [monkey testing](https://youtu.be/n8AbwEV5KnQ)
